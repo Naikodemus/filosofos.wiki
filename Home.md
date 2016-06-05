@@ -9,4 +9,4 @@
 
 ## Otros
 - Habermas
-- Adornos
+- Adorno
